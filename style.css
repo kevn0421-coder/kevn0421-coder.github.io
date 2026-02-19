@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.custom-nav {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+.custom-nav .nav-link {
+  color: white !important;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("comp.webp") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 120px;
+  color: white;
+  position: relative;
+  text-align: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.hero h3 {
+  font-size: 1.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: none !important;
+}
+
+.caret {
+  border-right: 3px solid white !important;
+  padding-right: 2px;
+}
+/* About Me text style */
+.about-text {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  font-weight: 400;
+  font-style: italic;
+  color: #d1d1d1;
+  letter-spacing: 0.5px;
+  font-family: "Playfair Display", serif; /* elegant font */
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+
+
+/* SKILLS */
+.skills {
+  background: #0b0f19;
+}
+
+.skill-card {
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.7);
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px cyan;
+}
+
+.skill-card img {
+  height: 80px;
+}
+
+.projects {
+  background: #0d1117;
+  text-align: center;
+}
+
+.project-box {
+  background: #111;
+  padding: 25px;
+  border-radius: 14px;
+  margin: 0 auto 25px auto;
+  max-width: 850px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+
+/* RESUME */
+.resume {
+  background: #0b0f19;
+}
+
+/* CONTACT */
+.contact {
+  background: #0d1117;
+}
+
+.contact a {
+  color: cyan;
+  text-decoration: none;
+}
+
+/* SCROLL REVEAL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
