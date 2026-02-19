@@ -135,4 +135,36 @@
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+
+}
+
+/* HERO RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero h3 {
+    font-size: 1.3rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .hero {
+    padding-top: 100px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero h3 {
+    font-size: 1.1rem;
+  }
 }
